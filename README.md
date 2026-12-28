@@ -1,18 +1,22 @@
-## Hi there 👋
+
+## Hi there, I'm Shivanjali Adsul!
+
 ### Welcome to my GitHub
-Let's connect on [LinkedIn](https://www.linkedin.com/in/shivanjali-adsul/)
 
-<!--
-**Shivanjaliadsul/Shivanjaliadsul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Focused on Java and Selenium automation, with hands-on experience in developing test scenarios, implementing automation frameworks, and validating real-world application workflows.
 
-Here are some ideas to get you started:
+- Currently working on **Java + Selenium Automation Frameworks**
+- Strengthening my skills in **Selenium WebDriver, Cucumber BDD, TestNG and API Testing**
+- Technologies: **Java, Selenium, Cucumber, TestNG, Maven, Git, GitHub and Jira**
+- Interested in building real-world automation projects and reusable testing frameworks.
+- Focused on improving software quality through efficient test automation.
+- Always open to learning new technologies and collaborating on interesting projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Project
+- **HRMS Automation Framework** – Automating real-world HRMS workflows using Java, Selenium WebDriver, Cucumber BDD, TestNG and Maven.
+
+### Let's Connect
+
+- LinkedIn: [Shivanjali Adsul](https://www.linkedin.com/in/shivanjali-adsul/)
+- GitHub: [Shivanjaliadsul](https://github.com/Shivanjaliadsul)
+
